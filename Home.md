@@ -1,5 +1,5 @@
 ### Benvenuti sulla wiki Deasy!
 
-Deasy è un bot capace di rispondere ai dubbi più frequenti posti dagli studenti Unitn Disi.
+Deasy è un bot capace di rispondere alle domande più frequenti poste dagli studenti Unitn Disi.
 
 https://gabrielemaurina.github.io/Deasy/
