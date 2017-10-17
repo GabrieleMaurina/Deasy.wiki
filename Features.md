@@ -1,4 +1,4 @@
-### Lista Feature
+### Lista Features
 
 Versione 1.0
 
