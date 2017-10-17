@@ -14,10 +14,11 @@ Il bot sarà in grado di fornire infomrazioni base riguardo i dubbi più frequen
 
 Versione 2.0
 
-Il bot sarà in grado di fornire infomrazioni più strutturate riguardo i dubbi più frequenti degli studenti Disi come:
+Il bot sarà in grado di fornire infomrazioni più strutturate riguardo i dubbi più frequenti degli studenti Disi e di offrire servizi come:
 
 * Orari Autobus e Treni.
 * Orari aule.
 * Voti studente.
 * Servizio Meteo.
 * Conversare con il bot.
+* Pagina web per aggiornare il bot.
