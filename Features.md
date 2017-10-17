@@ -10,6 +10,7 @@ Il bot sarà in grado di fornire infomrazioni base riguardo i dubbi più frequen
 * Informazioni riguardo la mensa (costi, tessera unitn, locazioni).
 * Come richiedere esonero tasse e borse di studio.
 * Informazioni riguardo il sistema di trasporti trentino.
+* Quali informazioni può fornire il bot.
 
 Versione 2.0
 
