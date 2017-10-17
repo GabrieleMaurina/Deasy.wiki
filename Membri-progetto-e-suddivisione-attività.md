@@ -6,11 +6,10 @@ Realizzazione di una pagina web hostata da un server node con una chat per poter
 ## Bot Logic
 Gabriele Maurina, Riccardo Facchin, Riccardo Ariotti  
 
-Realizzazione di un bot tramite DialogFlow capace di rispondere alle richieste di base dell'utente e di inoltrare le richieste al server node per richieste più complesse.
-
+Realizzazione di un bot tramite DialogFlow (bot API) capace di rispondere alle richieste di base dell'utente e di inoltrare le richieste al server node per richieste più complesse.
 
 ## Back End
 Michele Armellini, Marco Merlin  
 
-Realizzazione del server node capace di rispondere alle richieste della pagina web per comunicare con il bot e alle eventuali richieste del bot.
+Realizzazione del server node capace di rispondere alle richieste della pagina web per comunicare con il bot e alle eventuali richieste del bot (tramite API ad hoc).
 
