@@ -25,3 +25,5 @@ Il bot sarà in grado di fornire informazioni più strutturate riguardo i dubbi 
 * Voti studente.
 * Servizio Meteo.
 * Conversare con il bot.
+
+Sarà possibile chattare con il bot tramite telegram o altri sistemi di messaggistica.
