@@ -1,6 +1,6 @@
 ### Lista Features
 
-Versione 1.0
+**Versione 1.0**
 
 Il bot sarà in grado di fornire informazioni base riguardo i dubbi più frequenti degli studenti Disi come:
 
@@ -16,7 +16,7 @@ Sarà possibile chattare con il bot tramite una pagina web dedicata.
 
 Sarà presente una pagina ad accesso restrittivo dove sarà possibile aggiungere argomenti trattabili dal bot o modificare argomenti esistenti.
 
-Versione 2.0
+**Versione 2.0**
 
 Il bot sarà in grado di fornire informazioni più strutturate riguardo i dubbi più frequenti degli studenti Disi e di offrire servizi come:
 
