@@ -1,5 +1,3 @@
-## Features
-
 #### Versione 1.0
 
 Il bot sarà in grado di fornire informazioni base riguardo i dubbi più frequenti degli studenti Disi come:
