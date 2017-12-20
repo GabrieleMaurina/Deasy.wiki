@@ -1,2 +1,6 @@
 ### Acceptance testing
 
+L'Acceptance testing è stato effettuato tramite strategia Black Box.
+
+Il bot è stato sottoposto ad una serie di interrogazioni ed ha risposto a tutte con successo.
+
