@@ -15,7 +15,11 @@ Sarà possibile chattare con il bot tramite una pagina web dedicata.
 
 Sarà presente una pagina ad accesso restrittivo dove sarà possibile aggiungere argomenti trattabili dal bot o modificare argomenti esistenti.
 
-Il bot espone inoltre diverse api per la creazione, modifica e eliminazione di argomenti e funzionalità di cui il bot potrà disporre.
+Il bot espone inoltre diverse api per la creazione, modifica e eliminazione di argomenti e funzionalità di cui il bot potrà disporre. 
+
+Apiary link
+
+https://deasybot.docs.apiary.io 
 
 #### Versione 2.0
 
