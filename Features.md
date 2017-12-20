@@ -9,6 +9,7 @@ Il bot sarà in grado di fornire informazioni base riguardo i dubbi più frequen
 * Come richiedere esonero tasse e borse di studio.
 * Informazioni riguardo il sistema di trasporti trentino.
 * Quali informazioni può fornire il bot.
+* Orari Autobus e Treni.
 
 Sarà possibile chattare con il bot tramite una pagina web dedicata.
 
@@ -18,7 +19,6 @@ Sarà presente una pagina ad accesso restrittivo dove sarà possibile aggiungere
 
 Il bot sarà in grado di fornire informazioni più strutturate riguardo i dubbi più frequenti degli studenti Disi e di offrire servizi come:
 
-* Orari Autobus e Treni.
 * Orari aule.
 * Voti studente.
 * Servizio Meteo.
