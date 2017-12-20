@@ -15,6 +15,8 @@ Sarà possibile chattare con il bot tramite una pagina web dedicata.
 
 Sarà presente una pagina ad accesso restrittivo dove sarà possibile aggiungere argomenti trattabili dal bot o modificare argomenti esistenti.
 
+Il bot espone inoltre diverse api per la creazione, modifica e eliminazione di argomenti e funzionalità di cui il bot potrà disporre.
+
 #### Versione 2.0
 
 Il bot sarà in grado di fornire informazioni più strutturate riguardo i dubbi più frequenti degli studenti Disi e di offrire servizi come:
